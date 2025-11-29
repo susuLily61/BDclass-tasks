@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 顶部蓝色区域 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:background="@drawable/bg_profile_header"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/iv_avatar"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/ic_avatar"
+            android:background="@drawable/bg_avatar_circle"
+            android:scaleType="centerCrop"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_toEndOf="@id/iv_avatar"
+            android:layout_marginStart="16dp"
+            android:layout_centerVertical="true">
+
+            <TextView
+                android:id="@+id/tv_username_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="用户名"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_welcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="欢迎来到信息App"
+                android:textColor="#E0F2FF"
+                android:textSize="13sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- 列表区域 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 每一项都是一行 -->
+            <LinearLayout
+                android:id="@+id/row_profile_info"
+                style="@style/ProfileRowStyle">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_user" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="个人信息" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+            <!-- 底部分割线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"/>
+
+            <LinearLayout
+                android:id="@+id/row_favorite"
+                style="@style/ProfileRowStyle">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_bookmark" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="我的收藏" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+            <!-- 底部分割线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"/>
+
+            <LinearLayout
+                android:id="@+id/row_history"
+                style="@style/ProfileRowStyle">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_history" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="浏览历史" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+            <!-- 底部分割线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"/>
+
+            <LinearLayout
+                android:id="@+id/row_setting"
+                style="@style/ProfileRowStyle">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_setting" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="设置" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+            <!-- 底部分割线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"/>
+
+            <LinearLayout
+                android:id="@+id/row_about"
+                style="@style/ProfileRowStyle">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_info" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="关于我们" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+            <!-- 底部分割线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"/>
+
+            <LinearLayout
+                android:id="@+id/row_feedback"
+                style="@style/ProfileRowStyle"
+                android:layout_marginBottom="8dp">
+
+                <ImageView
+                    style="@style/ProfileRowIconStyle"
+                    android:src="@drawable/ic_message" />
+
+                <TextView
+                    style="@style/ProfileRowTextStyle"
+                    android:text="意见反馈" />
+
+                <ImageView
+                    style="@style/ProfileRowArrowStyle"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
